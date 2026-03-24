@@ -1,0 +1,20 @@
+{
+  "name": "vue-schema-form",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.3",
+    "vue-tsc": "^2.0.6"
+  }
+}
